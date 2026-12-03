@@ -1,0 +1,163 @@
+{
+  // ─────────────────────────────────────────────
+  // Apparence
+  // ─────────────────────────────────────────────
+  "workbench.colorTheme": "Catppuccin Frappé",
+  "workbench.iconTheme": "material-icon-theme",
+  "material-icon-theme.folders.theme": "specific",
+  "window.autoDetectColorScheme": false,
+
+  // ─────────────────────────────────────────────
+  // Fenêtre & layout
+  // ─────────────────────────────────────────────
+  "window.titleBarStyle": "custom",
+  "window.controlsStyle": "custom",
+  "window.commandCenter": false,
+  "workbench.activityBar.location": "top",
+  "workbench.sideBar.location": "right",
+  "workbench.editor.limit.enabled": true,
+  "workbench.editor.limit.value": 6,
+  "workbench.editorAssociations": {
+    "*.pdf": "pdf.preview",
+  },
+  "breadcrumbs.enabled": false,
+
+  // ─────────────────────────────────────────────
+  // Éditeur
+  // ─────────────────────────────────────────────
+  "editor.tabSize": 2,
+  "editor.largeFileOptimizations": false,
+  // CommitMono supporte pas les ligatures, faut move sur Nerd Font
+  // (la police doit être installée sur le système Linux)
+  "editor.fontFamily": "JetBrainsMono Nerd Font Propo",
+  // "editor.fontFamily": "JetBrainsMono Nerd Font Mono, monospace",
+  "editor.fontLigatures": true,
+  // "files.autoSave": "onFocusChange",
+
+  // ─────────────────────────────────────────────
+  // Formatage & code actions
+  // ─────────────────────────────────────────────
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit",
+  },
+
+  "php.suggest.basic": false,
+  // html completion in php files
+  "emmet.includeLanguages": {
+    "php": "html",
+  },
+
+  "[php]": {
+    "editor.defaultFormatter": "junstyle.php-cs-fixer",
+    "editor.formatOnSave": true,
+  },
+  "php-cs-fixer.executablePath": "${extensionPath}/php-cs-fixer.phar",
+  "php-cs-fixer.onsave": true,
+  "php-cs-fixer.rules": "@PSR12, no_extra_blank_lines",
+  "php-cs-fixer.documentFormattingProvider": true,
+
+  // ─────────────────────────────────────────────
+  // TypeScript / JavaScript
+  // ─────────────────────────────────────────────
+  "js/ts.updateImportsOnFileMove.enabled": "always",
+  "typescript.preferences.importModuleSpecifier": "non-relative",
+
+  // ─────────────────────────────────────────────
+  // Explorer
+  // ─────────────────────────────────────────────
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  "files.exclude": {
+    "pnpm-lock.yaml": true,
+  },
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.patterns": {
+    "*.ts": "${capture}.js",
+    "*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts",
+    "*.jsx": "${capture}.js",
+    "*.tsx": "${capture}.ts",
+    "tsconfig.json": "tsconfig.*.json",
+    "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, bun.lockb, bun.lock",
+    "*.sqlite": "${capture}.${extname}-*",
+    "*.db": "${capture}.${extname}-*",
+    "*.sqlite3": "${capture}.${extname}-*",
+    "*.db3": "${capture}.${extname}-*",
+    "*.sdb": "${capture}.${extname}-*",
+    "*.s3db": "${capture}.${extname}-*",
+  },
+  "search.searchOnType": false,
+
+  // ─────────────────────────────────────────────
+  // Git & sécurité
+  // ─────────────────────────────────────────────
+  "git.enableSmartCommit": true,
+  "git.confirmSync": false,
+  "security.workspace.trust.untrustedFiles": "open",
+
+  // ─────────────────────────────────────────────
+  // Terminal
+  // ─────────────────────────────────────────────
+  "terminal.integrated.gpuAcceleration": "off",
+
+  // ─────────────────────────────────────────────
+  // IA / Claude
+  // ─────────────────────────────────────────────
+  "chat.disableAIFeatures": true,
+  "claudeCode.preferredLocation": "panel",
+  "claudeCode.useTerminal": true,
+
+  // ─────────────────────────────────────────────
+  // Transparence (hérité de Vibrancy, voir note)
+  // ─────────────────────────────────────────────
+  "window.menuBarVisibility": "compact",
+
+  "background.fullscreen": {
+    "images": [
+      "https://raw.githubusercontent.com/Rastiann/settings/main/images/vscode.png",
+    ],
+    "opacity": 0.3,
+    "size": "cover",
+    "position": "center",
+    "interval": 0,
+  },
+  "background.enabled": true,
+  "php-cs-fixer.lastDownload": 1796242102349,
+  "workbench.colorCustomizations": {
+    "terminal.background": "#00000000",
+    "editorPane.background": "#1e1e1e00",
+    "editorGroupHeader.tabsBackground": "#1e1e1e00",
+    "editorGroupHeader.noTabsBackground": "#1e1e1e00",
+    "breadcrumb.background": "#1e1e1e00",
+    "editorGutter.background": "#1e1e1e00",
+    "panel.background": "#1e1e1e00",
+    "tab.activeBackground": "#1e1e1e00",
+    "tab.unfocusedActiveBackground": "#1e1e1e00",
+    "sideBar.background": "#1e1e1ecc",
+    "sideBarTitle.background": "#1e1e1ecc",
+    "activityBar.background": "#1e1e1ecc",
+    "editor.background": "#1e1e1ecc",
+    "tab.inactiveBackground": "#1e1e1ecc",
+    "tab.unfocusedInactiveBackground": "#1e1e1ecc",
+    "editorStickyScroll.background": "#1e1e1ecc",
+    "editorStickyScrollGutter.background": "#1e1e1ecc",
+    "sideBarStickyScroll.background": "#1e1e1ecc",
+    "panelStickyScroll.background": "#1e1e1ecc",
+    "terminalStickyScroll.background": "#1e1e1ecc",
+    "minimap.background": "#1e1e1ecc",
+    "inlineChat.background": "#1e1e1ee6",
+    "editorWidget.background": "#1e1e1ee6",
+    "editorHoverWidget.background": "#1e1e1ee6",
+    "editorSuggestWidget.background": "#1e1e1ee6",
+    "notifications.background": "#1e1e1ee6",
+    "notificationCenterHeader.background": "#1e1e1ee6",
+    "menu.background": "#1e1e1ee6",
+    "quickInput.background": "#1e1e1ee6",
+    "editor.lineHighlightBorder": "#00000000",
+  },
+  // ─────────────────────────────────────────────
+  // IA / Claude
+  // ─────────────────────────────────────────────
+  "security.workspace.trust.enabled": false,
+}
